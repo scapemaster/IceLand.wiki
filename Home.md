@@ -1,2 +1,2 @@
 Welcome to the IceLand wiki!
-You can find a documentation [[lost-in-sky.com/Applications/turnerwiki:iceland|here]]. In this early state it is locked. Permission only for developers.
+You can find a documentation [here](lost-in-sky.com/Applications/turnerwiki:iceland). In this early state it is locked. Permission only for developers.
